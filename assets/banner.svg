@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="ita-bhata-guard banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1e3a"/>
+      <stop offset="1" stop-color="#12325e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <g fill="none" stroke="#c9a227" stroke-width="3" opacity="0.85">
+    <rect x="70" y="196" width="150" height="44" rx="4"/>
+    <rect x="145" y="152" width="150" height="44" rx="4"/>
+    <rect x="70" y="108" width="150" height="44" rx="4"/>
+    <line x1="145" y1="196" x2="145" y2="240"/>
+    <line x1="220" y1="152" x2="220" y2="196"/>
+    <line x1="145" y1="108" x2="145" y2="152"/>
+  </g>
+  <text x="360" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="72" font-weight="700" fill="#f5f1e3">ita-bhata-guard</text>
+  <text x="364" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#9fd8c9">Brick-field season hisab audit for Bangladesh</text>
+  <text x="364" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#c9a227">Moulded → fired → sorted → sold · coal/1,000 · sardar dadon · buyer dues</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="ita-bhata-guard architecture">
+  <rect width="1280" height="360" fill="#0b1e3a"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#c9a227"/>
+    </marker>
+  </defs>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#f5f1e3">
+    <rect x="40" y="60" width="300" height="240" rx="12" fill="#12325e" stroke="#9fd8c9" stroke-width="2"/>
+    <text x="70" y="105" font-weight="700">Munshi registers (CSV)</text>
+    <text x="70" y="150">moulding.csv</text>
+    <text x="70" y="190">kiln.csv (rounds + coal)</text>
+    <text x="70" y="230">sorting.csv (grades)</text>
+    <text x="70" y="270">sales.csv · labour.csv</text>
+    <rect x="460" y="60" width="340" height="240" rx="12" fill="#12325e" stroke="#c9a227" stroke-width="2"/>
+    <text x="490" y="105" font-weight="700">Audit engine (stdlib)</text>
+    <text x="490" y="150">mass balance checks</text>
+    <text x="490" y="190">coal / 1,000 outlier</text>
+    <text x="490" y="230">dadon recovery · dues</text>
+    <text x="490" y="270">pace + season projection</text>
+    <rect x="920" y="60" width="320" height="240" rx="12" fill="#12325e" stroke="#9fd8c9" stroke-width="2"/>
+    <text x="950" y="105" font-weight="700">Reports</text>
+    <text x="950" y="150">EN / Bangla text</text>
+    <text x="950" y="190">JSON (full report)</text>
+    <text x="950" y="230">CSV (flags)</text>
+    <text x="950" y="270">strict exit for automation</text>
+  </g>
+  <line x1="350" y1="180" x2="450" y2="180" stroke="#c9a227" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="810" y1="180" x2="910" y2="180" stroke="#c9a227" stroke-width="3" marker-end="url(#arrow)"/>
+</svg>
