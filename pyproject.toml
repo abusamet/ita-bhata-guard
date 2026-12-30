@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ita-bhata-guard"
+version = "0.1.0"
+description = "Offline brick-field (ita bhata) season audit for Bangladesh: moulded-to-sold mass balance, coal per 1,000, sardar dadon recovery, buyer dues and advances, EN/BN reports."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "brick-kiln", "ita-bhata", "hisab", "audit", "small-business"]
+
+[project.scripts]
+ita-bhata-guard = "ita_bhata_guard.cli:main"
+
+[tool.setuptools]
+packages = ["ita_bhata_guard"]
